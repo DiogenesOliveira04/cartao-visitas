@@ -1,0 +1,83 @@
+/* Estilo Básico */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Container do Carrossel (Resposividade) */
+.carousel-container {
+    max-width: 800px; /* Largura máxima, se adapta a telas menores */
+    margin: 0 auto;
+    position: relative; /* Essencial para posicionar os botões */
+    overflow: hidden; /* Oculta as imagens que estão fora da visualização */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Slide Principal */
+.carousel-slide {
+    display: flex; /* Permite que as imagens fiquem lado a lado */
+    transition: transform 0.5s ease-in-out; /* Suaviza a transição de slides */
+}
+
+/* Imagens */
+.carousel-slide img {
+    width: 100%; /* Cada imagem ocupa 100% da largura do container */
+    height: auto;
+    flex-shrink: 0; /* Impede que as imagens encolham */
+    object-fit: cover; /* Garante que a imagem cubra o espaço sem distorcer */
+}
+
+/* Botões de Navegação */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 1.5em;
+    z-index: 10;
+    transition: background 0.3s;
+}
+
+.carousel-btn:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+/* Indicadores */
+.carousel-indicators {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.indicator {
+    display: inline-block;
+    height: 10px;
+    width: 10px;
+    margin: 0 5px;
+    background-color: #bbb;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.indicator.active {
+    background-color: #717171;
+}
